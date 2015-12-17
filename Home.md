@@ -6,3 +6,4 @@ GUI Helper Wiki へようこそ！
 GUI HelperでModdingが進みますように.....
 ***
 ##_1. GUI Helperとは？_
+> GUI Helperとは**MineCraft PE**で使えるScript Mod用の**テンプレート**の事を指します。
