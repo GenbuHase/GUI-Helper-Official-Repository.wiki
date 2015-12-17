@@ -1,3 +1,8 @@
-#_GUI Helper まとめWiki_
-GUI Helper まとめWiki へようこそ！
-<Font Color="#336699">A</Font>
+#_GUI Helper Wiki_
+<Span OnClick = "Message()">GUI Helper Wiki へようこそ！</Span>
+
+<Script Type = "Text/JavaScript">
+    function Message() {
+        alert("Welcome to GUI Helper Wiki!");
+    }
+</Script>
