@@ -1,1 +1,2 @@
-Welcome to the GUI-Helper wiki!
+#GUI Helper まとめWiki
+GUI Helper まとめWiki へようこそ！
