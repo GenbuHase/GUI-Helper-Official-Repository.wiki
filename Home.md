@@ -144,22 +144,6 @@ var Touch = {
 	Release: android.view.MotionEvent.ACTION_UP
 }
 ⏎
-var Text = {
-	InputType: {
-		Class_DateTime: android.text.InputType.TYPE_CLASS_DATETIME,
-		Class_Number: android.text.InputType.TYPE_CLASS_NUMBER,
-		Class_Phone: android.text.InputType.TYPE_CLASS_PHONE,
-		Class_Text: android.text.InputType.TYPE_CLASS_TEXT,
-		⏎
-		DateTime_Date: android.text.InputType.TYPE_DATETIME_VARIATION_DATE,
-		DateTime_Normal: android.text.InputType.TYPE_DATETIME_VARIATION_NORMAL,
-		DateTime_Time: android.text.InputType.TYPE_DATETIME_VARIATION_TIME,
-		⏎
-		Mask_Class: android.text.InputType.TYPE_MASK_CLASS,
-		Mask_Flags: android.text.InputType.TYPE_MASK_FLAGS,
-	}
-}
-⏎
 /*/
  *------------------------------
  *      Defined Functions
@@ -341,12 +325,11 @@ function AddTouch(ID, Text, TextSize, Color, TouchFuc, ReleaseFuc) {
 	return Touches[ID];
 }
 ⏎
-function AddEditText(ID, Type, Text, Color, BackGroundColor) {
+function AddEditText(ID, Text, Color, BackGroundColor) {
 	EditTexts[ID] = new android.widget.EditText(GUI);
 	EditTexts[ID].setText(Text);
 	EditTexts[ID].setTextColor(Color);
 	EditTexts[ID].setBackgroundColor(BackGroundColor);
-	EditTexts[ID].setInputType(Type);
 	⏎
 	return EditTexts[ID];
 }
