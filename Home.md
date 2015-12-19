@@ -1,9 +1,9 @@
-#_GUI Helper Wiki_
+# ～GUI Helper Wiki～
 GUI Helper Wiki へようこそ！
+<br>
+このサイトは**GUI Helper**についてまとめています。
 
-このサイトはGUI Helperについてまとめているサイトです。
-
-GUI HelperでModdingが進みますように.....
-***
-##_1. GUI Helperとは？_
+**GUI Helper**で皆様のModdingが進みますように.....
+****************************************************************************************************
+## _1. GUI Helperとは？_
 > GUI Helperとは**MineCraft PE**で使えるScript Mod用の**テンプレート**の事を指します。
