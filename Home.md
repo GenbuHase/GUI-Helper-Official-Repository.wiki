@@ -82,7 +82,7 @@ function newLevel() {
 			}, function() {
 				⏎
 			})
-		);
+		, 100, 50, Align.Right, Align.Bottom, 0, 0);
 	});
 }
 ⏎
