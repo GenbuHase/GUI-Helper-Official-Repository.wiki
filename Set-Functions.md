@@ -5,13 +5,5 @@
 >> <br>
 >> これを書かないとエラーが出てしまうので**必ず実行してください**。
 >
-> #### 2. 定数一覧
->> <Span Title = "Align.Top">**Top**</Span>：画面上
->> <br>
->> <Span Title = "Align.Bottom">**Bottom**</Span>：画面下
->> <br>
->> <Span Title = "Align.Left">**Left**</Span>：画面左
->> <br>
->> <Span Title = "Align.Right">**Right**</Span>：画面右
->> <br>
->> <Span Title = "Align.Center">**Center**</Span>：画面中央
+> #### 2. 引数一覧
+>> <Span Title = "Function型">**Content**</Span>：
