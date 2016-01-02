@@ -12,3 +12,36 @@
 >
 > #### 3. For Example
 >> 
+```JavaScript
+function newLevel() {
+	CreateGUI(function() {
+		SetOnPopUpWindow(0,
+			AddButton(0, "For Example", Size.Wrap, Color.White, function() {
+				clientMessage("例題コード");
+			}, function() {
+				⏎
+			})
+		, Size.Wrap, Size.Wrap, Align.Right, Align.Center, 0, 0);
+	});
+}
+```
+----------------------------------------------------------------------------------------------------
+>> ##### 実行結果
+----------------------------------------------------------------------------------------------------
+>>> <PRE>
+>>> 
+>>> 
+>>> 
+>>> 
+>>> 
+>>> 
+>>> 										<Button>AAAAAAAA</Button>
+>>> 
+>>> 
+>>> 
+>>> 
+>>> 
+>>> 
+>>> 
+>>> 
+>>> </PRE>
