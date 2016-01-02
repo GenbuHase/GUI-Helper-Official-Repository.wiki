@@ -1,1 +1,1 @@
-<Span Align = "Right">Copyright © 2015-2016 Genbu Project and Genbu Hase All Rights Reversed.</Span>
+<DIV Align = "Right">Copyright © 2015-2016 Genbu Project and Genbu Hase All Rights Reversed.</DIV>
