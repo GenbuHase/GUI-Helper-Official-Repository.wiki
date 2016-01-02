@@ -1,16 +1,16 @@
-# ～GUI Helper Wiki～
+# **～GUI Helper Wiki～**
 GUI Helper Wiki へようこそ！
 <br>
 このサイトは**GUI Helper**についてまとめています。
 
 **GUI Helper**で皆様のModdingが進みますように.....
-****************************************************************************************************
+
 ## _1. GUI Helperとは？_
 > GUI Helperとは**MineCraft PE**で使えるScript Mod用の**テンプレート**です。
 > <br>
 > GUI Helperを使うことによって、今まで出来なかったコードの簡略化が可能となります。
-> <br>
-> 例えば、このようなコード(Code 1)が
+> 
+> 例えば、Code 1のようなコードが
 >>
 ```JavaScript
 /*/
@@ -19,61 +19,78 @@ GUI Helper Wiki へようこそ！
  *==================================================
 /*/
 var a = com.mojang.minecraftpe.MainActivity.currentMainActivity.get();
-var buttonset = false;
 ⏎
-function modTick() {
-    if(getCarriedItem() == アイテムID && !buttonset) {
-        GUI();
-        buttonset = true;
-    } else if(buttonset && getCarriedItem() !== アイテムID) {
-        CloseGUI();
-        buttonset=false;
-    }
+function newLevel() {
+	GUI();
+}
+⏎
+function leaveGame() {
+	CloseGUI();
 }
 ⏎
 function GUI() {
-    a.runOnUiThread(
-        new java.lang.Runnable({
-            run:function() {
-                try {
-                    c = new android.widget.Button(a);
-                    c.setText("ボタンの文字");
-                    d = new android.view.View.OnClickListener() {
-                        onClick:function() {
-                            //ボタンを押したとき起こすこと
-                        }
-                    }
-                    c.setOnClickListener(d);
-                    e = new android.widget.PopupWindow(c,100,50);
-                    e.showAtLocation(a.getWindow().getDecorView(), android.view.Gravity.RIGHT | android.view.Gravity.BOTTOM, 0, 0);
-                } catch(f) {
-                    clientMessage(f);
-                }
-            }
-        })
-    )
+	a.runOnUiThread(
+		new java.lang.Runnable({
+			run:function() {
+				try {
+					c = new android.widget.Button(a);
+					c.setText("ボタンの文字");
+					d = new android.view.View.OnClickListener() {
+						onClick:function() {
+							clientMessage("ボタンが押されました");
+						}
+					}
+					c.setOnClickListener(d);
+					e = new android.widget.PopupWindow(c,100,50);
+					e.showAtLocation(a.getWindow().getDecorView(), android.view.Gravity.RIGHT | android.view.Gravity.BOTTOM, 0, 0);
+				} catch(f) {
+					clientMessage(f);
+				}
+			}
+		})
+	)
 }
 ⏎
 function CloseGUI() {
-    a.runOnUiThread(
-        new java.lang.Runnable({
-            run: function() {
-                try {
-                    e.dismiss();
-                } catch(er) {
-                    clientMessage(er);
-                }
-            }
-        })
-    );
+	a.runOnUiThread(
+		new java.lang.Runnable({
+			run: function() {
+				try {
+					e.dismiss();
+				} catch(er) {
+					clientMessage(er);
+				}
+			}
+		})
+	);
 }﻿
 ```
 
-> GUI Helperを使うと下の2つ(Code 2, Code 3)のようにコードを整理する事が出来ます。
-> <br>
-> (Code 2はGUI Helper Release 1.10, Code 3はGUI Helper Release 1.09)
+> GUI Helperを使うとCode 2のようにコードを整理する事が出来ます。
 >>
 ```JavaScript
+/*/
+ *==================================================
+ *======================Code 2======================
+ *==================================================
+/*/
+function newLevel() {
+	CreateGUI(function() {
+		SetOnPopUpWindow(0,
+			AddButton(0, "ボタンの文字", Size.Wrap, Color.White, function() {
+				clientMessage("ボタンが押されました");
+			}, function() {
+				⏎
+			})
+		);
+	});
+}
+⏎
+function leaveGame() {
+	DeleteGUI(0);
+}
+⏎
+⏎
 /*/
  *###########################################################################
  *#GUI Helper Release 1.10
