@@ -6,4 +6,4 @@
 >> これを書かないとエラーが出てしまうので**必ず実行してください**。
 >
 > #### 2. 引数一覧
->> CreateGUI(<Span Title = "Function型">Content</Span>);
+>> **CreateGUI**(<Span Title = "Function型">Property</Span>);
