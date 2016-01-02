@@ -1,3 +1,8 @@
 ## **メニュー**
 #### [トップページ](https://github.com/GenbuHase/GUI-Helper/wiki/)
-<PRE Style = "">GUI Helper Reference Guide</PRE>
+> **GUI Helper Reference Guide**
+>> [1. セット関数](https://github.com/GenbuHase/GUI-Helper/wiki/Set-Functions)
+>> <br>
+>> [2. プロパティ関数](https://github.com/GenbuHase/GUI-Helper/wiki/Property-Functions)
+>> <br>
+>> [3. 定数](https://github.com/GenbuHase/GUI-Helper/wiki/Constants)
