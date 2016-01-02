@@ -1,2 +1,2 @@
-# **GUI Helper Reference Guide === 定数**
+## **GUI Helper Reference Guide === 定数**
 ### 1. Align
