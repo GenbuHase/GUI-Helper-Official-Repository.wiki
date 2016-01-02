@@ -44,3 +44,14 @@
 >> <Span Title = "Color.Transparent">**Transparent**</Span>：透明
 >> <br>
 >> <Span Title = "Color.ARGB(Alpha, Red, Green, Blue)">**ARGB(Alpha, Red, Green, Blue)**</Span>：#AARRGGBBの色
+
+### <Span Title = "全3種類">Sizeクラス</Span>
+> #### 1. 概要
+>> 文字などの大きさを制御する定数
+>
+> #### 2. 定数一覧
+>> <Span Title = "Size.Wrap">**Wrap**</Span>：サイズに合わせる
+>> <br>
+>> <Span Title = "Size.Match">**Match**</Span>：画面一杯に合わせる
+>> <br>
+>> <Span Title = "Size.Fill">**Fill**</Span>：画面一杯に合わせる(非推奨)
