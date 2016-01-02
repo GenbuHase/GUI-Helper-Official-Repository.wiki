@@ -16,15 +16,15 @@
 
 ### <Span Title = "全13種類">Colorクラス</Span>
 > #### 1. 概要
->> 文字列やレイアウトの並びを制御する定数
+>> 文字列や背景の色を制御する定数
 >
 > #### 2. 定数一覧
->> <Span Title = "Align.Top">**Top**</Span>：画面上
+>> <Span Title = "Align.Top">**Black**</Span>：黒色
 >> <br>
->> <Span Title = "Align.Bottom">**Bottom**</Span>：画面下
+>> <Span Title = "Align.Bottom">**Blue**</Span>：青色
 >> <br>
->> <Span Title = "Align.Left">**Left**</Span>：画面左
+>> <Span Title = "Align.Left">**Cyan**</Span>：水色
 >> <br>
->> <Span Title = "Align.Right">**Right**</Span>：画面右
+>> <Span Title = "Align.Right">**DarkGray**</Span>：濃い灰色
 >> <br>
 >> <Span Title = "Align.Center">**Center**</Span>：画面中央
