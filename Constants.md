@@ -4,12 +4,12 @@
 >> 文字列やレイアウトの並びを制御する定数
 >
 > #### 2. 定数一覧
->> **Top**：画面上
+>> <Span Title = "Align.Top">**Top**</Span>：画面上
 >> <br>
->> **Bottom**：画面下
+>> <Span Title = "Align.Bottom">**Bottom**</Span>：画面下
 >> <br>
->> **Left**：画面左
+>> <Span Title = "Align.Left">**Left**</Span>：画面左
 >> <br>
->> **Right**：画面右
+>> <Span Title = "Align.Right">**Right**</Span>：画面右
 >> <br>
->> **Center**：画面中央
+>> <Span Title = "Align.Center">**Center**</Span>：画面中央
