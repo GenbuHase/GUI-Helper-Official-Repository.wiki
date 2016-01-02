@@ -1,4 +1,4 @@
-# **GUI Helper Reference Guide === セット関数**
+## **GUI Helper Reference Guide === セット関数**
 ### CreateGUI
 > #### 1. 概要
 >> GUIを定義するために初期化します。
