@@ -19,12 +19,12 @@
 >> 文字列や背景の色を制御する定数
 >
 > #### 2. 定数一覧
->> <Span Title = "Align.Top">**Black**</Span>：黒色
+>> <Span Title = "Color.Black">**Black**</Span>：黒色
 >> <br>
->> <Span Title = "Align.Bottom">**Blue**</Span>：青色
+>> <Span Title = "Color.Blue">**Blue**</Span>：青色
 >> <br>
->> <Span Title = "Align.Left">**Cyan**</Span>：水色
+>> <Span Title = "Color.Cyan">**Cyan**</Span>：水色
 >> <br>
->> <Span Title = "Align.Right">**DarkGray**</Span>：濃い灰色
+>> <Span Title = "Color.DarkGray">**DarkGray**</Span>：濃い灰色
 >> <br>
->> <Span Title = "Align.Center">**Center**</Span>：画面中央
+>> <Span Title = "Color.Gray">**Gray**</Span>：灰色
