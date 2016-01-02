@@ -28,3 +28,19 @@
 >> <Span Title = "Color.DarkGray">**DarkGray**</Span>：濃い灰色
 >> <br>
 >> <Span Title = "Color.Gray">**Gray**</Span>：灰色
+>> <br>
+>> <Span Title = "Color.Green">**Green**</Span>：緑色
+>> <br>
+>> <Span Title = "Color.LightGray">**LightGray**</Span>：薄い灰色
+>> <br>
+>> <Span Title = "Color.Magenta">**Magenta**</Span>：桃色
+>> <br>
+>> <Span Title = "Color.Red">**Red**</Span>：赤色
+>> <br>
+>> <Span Title = "Color.White">**White**</Span>：白色
+>> <br>
+>> <Span Title = "Color.Yellow">**Yellow**</Span>：黄色
+>> <br>
+>> <Span Title = "Color.Transparent">**Transparent**</Span>：透明
+>> <br>
+>> <Span Title = "Color.ARGB(Alpha, Red, Green, Blue)">**ARGB(Alpha, Red, Green, Blue)**</Span>：#AARRGGBBの色
