@@ -7,8 +7,9 @@
 >
 > #### 2. 引数一覧
 >> **CreateGUI**(<Span Title = "Function型">Property</Span>);
->> <br>
->> ＞＞＞Property：Function型
+```
+	Property：Function型
+```
 >
 > #### 3. For Example
 >> 
