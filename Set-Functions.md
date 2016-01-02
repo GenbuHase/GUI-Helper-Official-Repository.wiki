@@ -35,7 +35,7 @@ function newLevel() {
 >>> 
 >>> 
 >>> 
->>> 										<Button>AAAAAAAA</Button>
+>>> 
 >>> 
 >>> 
 >>> 
