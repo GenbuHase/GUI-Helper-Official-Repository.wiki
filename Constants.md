@@ -1,4 +1,4 @@
-# **GUI Helper Reference Guide === 定数**
+## **GUI Helper Reference Guide === 定数**
 ### <Span Title = "全5種類">Alignクラス</Span>
 > #### 1. 概要
 >> 文字列やレイアウトの並びを制御する定数
