@@ -509,4 +509,4 @@ function AddScrollView(ID, Content) {
 }
 ```
 
-> このように、コードを管理しやすくする事が出来ます。
+> このように、GUI Helperを使うとコードを管理しやすくなります。
