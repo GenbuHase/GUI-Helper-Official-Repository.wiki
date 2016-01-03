@@ -29,7 +29,7 @@ function newLevel() {
 
 ### DeleteGUI
 > #### 1. 概要
->> IDを指定したGUI(SetOnPopUpWindowをしたGUI)を消去します。
+>> 指定されたIDのGUIを消去します。
 >
 > #### 2. 引数一覧
 >> **DeleteGUI**(<Span Title = "int型">ID</Span>);
