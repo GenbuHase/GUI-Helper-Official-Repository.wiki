@@ -508,3 +508,5 @@ function AddScrollView(ID, Content) {
 	return ScrollViews[ID];
 }
 ```
+
+> このように、コードを管理しやすくする事が出来ます。
