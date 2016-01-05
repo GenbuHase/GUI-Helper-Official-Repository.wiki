@@ -40,18 +40,18 @@ CreateGUI(a);
 ##関数リスト
 | 関数名 | 引数(int型=整数値、String型=文字列、float型=小数点を持つ数、boolean型=真理値、const型=定数、func型=関数、View型=ビュー) | 戻り値（View型） |
 | :---: | :---: | :---: |
-| AddTextView | int ID, String Text, float TextSize, const Color, const XTextAlign, const YTextAlign, func Fuc, func LongFuc | TextViews[ID] | 
-| AddButton | int ID, String Text, float TextSize, const Color, func Fuc, func LongFuc | Buttons[ID] | 
-| AddToggle | int ID, String Text1, String Text2, float TextSize1, float TextSize2, const Color1, const Color2, func Fuc1, func Fuc2, func LongFuc | Toggles[ID] | 
-| AddTouch | int ID, String Text, float TextSize, const Color, func TouchFuc, func ReleaseFuc | Touchs[ID] | 
-| AddEditText | int ID, String Text, const Color, const BackGroundColor | EditTexts[ID] |
-| AddCheckBox | int ID, boolean Value, func ChangeFuc | CheckBoxes[ID] | 
-| AddSeekBar | int ID, int Value, int MaxValue, func DragFuc, fun TouchFuc, func ReleaseFuc | SeekBars[ID] | 
-| AddProgressBar | int ID, int Value, int MaxValue, String Size, const Color | ProgressBars[ID] | 
-| AddImageButton | int ID, String Mode, String URL | ImageButtons[ID] | 
-| AddImageView | int ID, String Mode, String URL | ImageViews[ID] | 
-| AddLinearLayout | int ID, String Type, View Content | LinearLayouts[ID] | 
-| AddScrollView | int ID, View Content | ScrollViews[ID] | 
+| [AddTextView] (#addtextview) | int ID, String Text, float TextSize, const Color, const XTextAlign, const YTextAlign, func Fuc, func LongFuc | TextViews[ID] | 
+| [AddButton] (#addbutton) | int ID, String Text, float TextSize, const Color, func Fuc, func LongFuc | Buttons[ID] | 
+| [AddToggle] (#addtoggle) | int ID, String Text1, String Text2, float TextSize1, float TextSize2, const Color1, const Color2, func Fuc1, func Fuc2, func LongFuc | Toggles[ID] | 
+| [AddTouch] (#addtouch) | int ID, String Text, float TextSize, const Color, func TouchFuc, func ReleaseFuc | Touchs[ID] | 
+| [AddEditText] (#addedittext) | int ID, String Text, const Color, const BackGroundColor | EditTexts[ID] |
+| [AddCheckBox] (#addcheckbox) | int ID, boolean Value, func ChangeFuc | CheckBoxes[ID] | 
+| [AddSeekBar] (#addseekbar) | int ID, int Value, int MaxValue, func DragFuc, fun TouchFuc, func ReleaseFuc | SeekBars[ID] | 
+| [AddProgressBar] (#addprogressbar) | int ID, int Value, int MaxValue, String Size, const Color | ProgressBars[ID] | 
+| [AddImageButton] (#addimagebutton) | int ID, String Mode, String URL | ImageButtons[ID] | 
+| [AddImageView] (#addimageview) | int ID, String Mode, String URL | ImageViews[ID] | 
+| [AddLinearLayout] (#addlinearlayout) | int ID, String Type, View Content | LinearLayouts[ID] | 
+| [AddScrollView] (#addscrollview) | int ID, View Content | ScrollViews[ID] | 
 
 ### AddTextView
 ```
