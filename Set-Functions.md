@@ -14,7 +14,7 @@
 | [SetOnPopUpWindow] (#setonpopupwindow) | int ID, View Content, int Width, int Height, const XAlign, const YAlign, int XPosition, int YPosition | ポップアップを設定する |
 | [SetOnDialog] (#setondialog) | int ID, String Title, View Content | ダイアログを設定する |
 
-###<a name ="creategui"> CreateGUI
+### CreateGUI
 ```
 CreateGUI(Content);
 ```
