@@ -1,12 +1,13 @@
 ## **GUI Helper Reference Guide === セット関数**
 このページは編集中です。間違いを含んでいる可能性があります。
+
 ### 概要
  プロパティ関数で作ったViewを表示させる為の関数。
  これらの関数に戻り値はない。
 ##関数リスト
 | 関数名 | 引数(int型=整数値、String型=文字列、float型=小数点を持つ数、boolean型=真理値、const型=定数、func型=関数、View型=ビュー) | 簡易説明 |
 | :---: | :---: | :---: |
-| CreateGUI | func Content | GUIを表示する |
+| [CreateGUI] (https://github.com/GenbuHase/GUI-Helper-Official-Repository/wiki/Set-Functions#creategui-1) | func Content | GUIを表示する |
 | DeleteGUI | int ID | ポップアップを消す |
 | DeleteAllGUI | null | ポップアップを**全て**消す |
 | | | |
