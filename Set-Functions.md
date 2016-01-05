@@ -7,14 +7,14 @@
 ##関数リスト
 | 関数名 | 引数(int型=整数値、String型=文字列、float型=小数点を持つ数、boolean型=真理値、const型=定数、func型=関数、View型=ビュー) | 簡易説明 |
 | :---: | :---: | :---: |
-| [CreateGUI] (https://github.com/GenbuHase/GUI-Helper-Official-Repository/wiki/Set-Functions#creategui-1) | func Content | GUIを表示する |
-| DeleteGUI | int ID | ポップアップを消す |
-| DeleteAllGUI | null | ポップアップを**全て**消す |
+| [CreateGUI] (#creategui) | func Content | GUIを表示する |
+| [DeleteGUI] (#deletegui) | int ID | ポップアップを消す |
+| [DeleteAllGUI] (#deleteallgui) | null | ポップアップを**全て**消す |
 | | | |
-| SetOnPopUpWindow | int ID, View Content, int Width, int Height, const XAlign, const YAlign, int XPosition, int YPosition | ポップアップを設定する |
-| SetOnDialog | int ID, String Title, View Content | ダイアログを設定する |
+| [SetOnPopUpWindow] (#setonpopupwindow) | int ID, View Content, int Width, int Height, const XAlign, const YAlign, int XPosition, int YPosition | ポップアップを設定する |
+| [SetOnDialog] (#setondialog) | int ID, String Title, View Content | ダイアログを設定する |
 
-### CreateGUI
+###<a name ="creategui"> CreateGUI
 ```
 CreateGUI(Content);
 ```
