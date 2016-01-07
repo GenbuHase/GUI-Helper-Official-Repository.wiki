@@ -1,73 +1,79 @@
 ## **GUI Helper Reference Guide === セット関数**
-このページは編集中です。間違いを含んでいる可能性があります。
-
-### 概要
- プロパティ関数で作ったViewを表示させる為の関数。
- これらの関数に戻り値はない。
-##関数リスト
-| 関数名 | 引数(int型=整数値、String型=文字列、float型=小数点を持つ数、boolean型=真理値、const型=定数、func型=関数、View型=ビュー) | 簡易説明 |
-| :---: | :---: | :---: |
-| [CreateGUI] (#creategui) | func Content | GUIを表示する |
-| [DeleteGUI] (#deletegui) | int ID | ポップアップを消す |
-| [DeleteAllGUI] (#deleteallgui) | null | ポップアップを**全て**消す |
-| | | |
-| [SetOnPopUpWindow] (#setonpopupwindow) | int ID, View Content, int Width, int Height, const XAlign, const YAlign, int XPosition, int YPosition | ポップアップを設定する |
-| [SetOnDialog] (#setondialog) | int ID, String Title, View Content | ダイアログを設定する |
-
 ### CreateGUI
+> #### 1. 概要
+>> GUIを定義するために初期化します。
+>> <br>
+>> これを書かないとエラーが出てしまうので**必ず実行してください**。
+> 
+> #### 2. 引数一覧
+>> **CreateGUI**(<Span Title = "Function型">Content</Span>);
+>> 
 ```
-CreateGUI(Content);
+Content：Function型
 ```
-* ポップアップ又はダイアログを表示させる。
-* `Content`には関数名が入り、引数なしで実行される。
-  * その関数の中に`SetOnPopUpWindow`、`SetOnDialog`を記述する。
-* これを書かないとエラーが出てしまうので**必ず実行してください**。
-
-example:
-```javascript
+> 
+> #### 3. For Example
+>> 
+```JavaScript
 function newLevel() {
-	CreateGUI(function() {
-		SetOnPopUpWindow(0,
-			AddButton(0, "For Example", Size.Wrap, Color.White, function() {
-				clientMessage("例題コード");
-			}, function() {
-				
-			})
-		, Size.Wrap, Size.Wrap, Align.Right, Align.Center, 0, 0);
-	});
+    CreateGUI(function() {
+        SetOnPopUpWindow(0,
+            AddButton(0, "For Example", Size.Wrap, Color.White, function() {
+                clientMessage("例題コード");
+            }, function() {
+                ⏎
+            })
+        , Size.Wrap, Size.Wrap, Align.Right, Align.Center, 0, 0);
+    });
 }
 ```
 
 ### DeleteGUI
+> #### 1. 概要
+>> 指定したIDのGUIを消去します。
+>> <br>
+>> 尚、SetOnPopUpWindow関数を実行したGUIのみを対象とします。
+> 
+> #### 2. 引数一覧
+>> **DeleteGUI**(<Span Title = "int型">ID</Span>);
+>> 
 ```
-DeleteGUI(ID);
+ID：int型
 ```
-* 指定されたIDのポップアップを消去します。
-
-example:
-```javascript
+> 
+> #### 3. For Example
+>> 
+```JavaScript
 function newLevel() {
-	CreateGUI(function() {
-		SetOnPopUpWindow(0,
-			AddButton(0, "For Example", Size.Wrap, Color.White, function() {
-				clientMessage("例題コード");
-			}, function() {
-				
-			})
-		, Size.Wrap, Size.Wrap, Align.Right, Align.Center, 0, 0);
-	});
+    CreateGUI(function() {
+        SetOnPopUpWindow(0,
+            AddButton(0, "For Example", Size.Wrap, Color.White, function() {
+                clientMessage("例題コード");
+            }, function() {
+                ⏎
+            })
+        , Size.Wrap, Size.Wrap, Align.Right, Align.Center, 0, 0);
+    });
 }
-
+⏎
 function leaveGame() {
-	DeleteGUI(0)
+    DeleteGUI(0)
 }
 ```
 
 ### DeleteAllGUI
+> #### 1. 概要
+>> 全てのGUIを消去します。
+>> <br>
+>> 尚、SetOnPopUpWindow関数を実行したGUIのみを対象とします。
+>
+> #### 2. 引数一覧
+>> **DeleteAllGUI**();
+>
+> #### 3. For Example
+>> 
+```JavaScript
 ```
-DeleteAllGUI();
-```
-* 全てのPopUpWindowを停止﻿
 
 example:
 ```javascript
