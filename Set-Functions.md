@@ -9,8 +9,9 @@
 |                                     |**_Align_** XAlign, **_Align_** YAlign, **_int_** XPosition, **_int_** YPosition|
 |[ShowDialog](#showdialog)|**_int_** ID, **_String_** Title, **_Widget_** Content|
 |[ShowAlertDialog](#showalertdialog)|**_int_** ID, **_String_** Title, **_String_** Message,|
-||**_String_** Text1, **_String_** Text2, **_String_** Text3,|
-||**_function_** Button1Fuc, **_function_** Button2Fuc, **_function_** Button3Fuc, **_Boolean_** IsCancelable|
+|                                   |**_String_** Text1, **_String_** Text2, **_String_** Text3,|
+|                                   |**_function_** Button1Fuc, **_function_** Button2Fuc, **_function_** Button3Fuc,|
+|                                   |**_Boolean_** IsCancelable|
 
 ### CreateGUI
 > #### 1. 概要
