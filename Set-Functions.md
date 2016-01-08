@@ -5,7 +5,7 @@
 |[CreateGUI](#creategui)|無し|
 |[DeleteGUI](#deletegui)|**_int_** ID|
 |[DeleteAllGUI](#deleteallgui)|無し|
-|[SetOnPopUpWindow](#setonpopupwindow)|**_int_** ID, **_Widget_** Content, **_int_** XSize, **_int_** YSize, **_Align_** XAlign, **_Align_** YAlign, **_int_** XPosition, **_int_** YPosition|
+|[SetOnPopUpWindow](#setonpopupwindow)|**_int_** ID, **_Widget_** Content, **_int_** XSize, **_int_** YSize,<br>**_Align_** XAlign, **_Align_** YAlign, **_int_** XPosition, **_int_** YPosition|
 |[SetOnDialog](#setondialog)|**_int_** ID, **_String_** Title, **_Widget_** Content|
 
 ### CreateGUI
