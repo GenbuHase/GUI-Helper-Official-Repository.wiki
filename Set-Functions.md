@@ -2,7 +2,12 @@
 ### 関数リスト
 |関数名|引数|
 |:----------:|:----------:|
-|[CreateGUI](#CreateGUI)|            |
+|[CreateGUI](#creategui)|無し|
+|[DeleteGUI](#deletegui)|**_int_** ID|
+|[DeleteAllGUI](#deleteallgui)|無し|
+|[SetOnPopUpWindow](#setonpopupwindow)|**_int_** ID, **_Widget_** Content, **_int_** XSize, **_int_** YSize, **_Align_** XAlign, **_Align_** YAlign, **_int_** XPosition, **_int_** YPosition|
+|[SetOnDialog](#setondialog)|**_int_** ID, **_String_** Title, **_Widget_** Content|
+
 ### CreateGUI
 > #### 1. 概要
 >> GUIを定義するために初期化します。
@@ -23,7 +28,7 @@ function newLevel() {
 	CreateGUI(function() {
 		SetOnPopUpWindow(0,
 			AddButton(0, "For Example", Size.Wrap, Color.White, function() {
-				clientMessage("例題コード");
+				clientMessage("例コード");
 			}, function() {
 				⏎
 			})
