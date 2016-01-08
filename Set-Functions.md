@@ -57,7 +57,7 @@ function newLevel() {
 }
 ⏎
 function leaveGame() {
-	DeleteGUI(0)
+	DeleteGUI(0);
 }
 ```
 
@@ -74,7 +74,27 @@ function leaveGame() {
 >> 
 ```JavaScript
 function newLevel() {
-	
+	CreateGUI(function() {
+		SetOnPopUpWindow(0,
+			AddButton(0, "ボタン増殖", 10, Color.White, function() {
+				i++;
+				⏎
+				SetOnPopUpWindow(i,
+					AddButton(i, i.toString(), 10, Color.Blue, function() {
+						⏎
+					}, function() {
+						⏎
+					})
+				, Size.Wrap, 100, Align.Right, Align.Top, 0, 100 * i);
+			}, function() {
+				⏎
+			})
+		, Size.Wrap, 100, Align.Right, Align.Top, 0, 0);
+	});⏎
+}
+⏎
+function leaveGame() {
+	DeleteAllGUI();
 }
 ```
 
