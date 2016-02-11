@@ -121,7 +121,14 @@ function leaveGame() {
 >> なのでワールド退出の時などには`DeleteGUI`関数を実行してください。
 >
 > #### 2. 引数一覧
->> **SetOnPopUpWindow**();
+>> **SetOnPopUpWindow**(<Span Title = "int型">ID</Span>, 
+>>                      <Span Title = "Widget型">Content</Span>, 
+>>                      <Span Title = "int型">Width</Span>,
+>>                      <Span Title = "int型">Height</Span>,
+>>                      <Span Title = "Align型">XAlign</Span>,
+>>                      <Span Title = "Align型">YAlign</Span>,
+>>                      <Span Title = "int型">XPosition</Span>,
+>>                      <Span Title = "int型">YPosition</Span>);
 >
 > #### 3. For Example
 >> 
