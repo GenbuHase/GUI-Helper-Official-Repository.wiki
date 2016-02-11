@@ -129,57 +129,21 @@ function leaveGame() {
 >>                      <Span Title = "Align型">YAlign</Span>,
 >>                      <Span Title = "int型">XPosition</Span>,
 >>                      <Span Title = "int型">YPosition</Span>);
->
+>> 
+```
+ID：int型
+Content：Widget型
+Width：int型
+Height：int型
+XAlign：Align型
+YAlign：Align型
+XPosition：int型
+YPosition：int型
+```
+> 
 > #### 3. For Example
 >> 
 ```JavaScript
-function cm(){clientMessage("テスト");}
-function Longcm(){clientMessage("長押し");}
-var i=0;
-var j=1;
-var k=1;
-function setOPUW(){
-  var XPosition=5*i*j;
-  var YPosition=5*i*k;
-  var a=AddButton(i, "x"+XPosition+" y"+YPosition, 15, Color.Black, cm, Longcm);
-  SetOnPopUpWindow(i, a, Size.Wrap, Size.Wrap, Align.Center, Align.Center, XPosition, YPosition);
-  i++;
-  if(i%2==0){j=-j;}
-  if(i%2==1){k=-k;}
-}
-
-function useItem(x,y,z,itemID) {
-  if(itemID==280){
-    CreateGUI(setOPUW);
-  }
-}
-```
-
-### SetOnDialog
-```
-SetOnDialog(ID, Title, Content);
-```
-* ダイアログを設定する関数
-  * ダイアログはポップアップとは違い、ダイアログの外をタップすると消える。
-* **この関数は必ず`CreateGUI`の中でのみ動かすこと**。
-* `Content`にはプロパティ関数で作ったView型オブジェクトを入れる。
-* ダイアログの上に`Title`が、その下に区切り線が表示される。
-  * `Content`は区切り線の下の領域に表示される。
-
-example:
-```javascript
-function cm(){clientMessage("テスト");}
-function Longcm(){clientMessage("長押し");}
-var i=0;
-function setOPUW(){
-  var a=AddButton(i, i+"番目のボタン", 15+i, Color.Black, cm, Longcm);
-  SetOnDialog(i, "タイトル", a);
-  i++;
-}
-
-function useItem(x,y,z,itemID) {
-  if(itemID==280){
-    CreateGUI(setOPUW);
-  }
+function newLevel() {
 }
 ```
