@@ -62,7 +62,7 @@ function newLevel() {
 	CreateGUI(function() {
 		SetOnPopUpWindow(0,
 			AddButton(0, "For Example", Size.Wrap, Color.White, function() {
-				clientMessage("例題コード");
+				clientMessage("例コード");
 			}, function() {
 				⏎
 			})
@@ -119,9 +119,13 @@ function leaveGame() {
 >> 消去処理をしない限りは**画面に残ります**。
 >> 
 >> なのでワールド退出の時などには`DeleteGUI`関数を実行してください。
-
-example:
-```javascript
+>
+> #### 2. 引数一覧
+>> **SetOnPopUpWindow**();
+>
+> #### 3. For Example
+>> 
+```JavaScript
 function cm(){clientMessage("テスト");}
 function Longcm(){clientMessage("長押し");}
 var i=0;
