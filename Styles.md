@@ -43,7 +43,7 @@
 >> <br>
 >> <Span Title = "Color.Transparent">**Transparent**</Span>：透明
 >> <br>
->> <Span Title = "Color.ARGB(Alpha, Red, Green, Blue)">**ARGB(Alpha, Red, Green, Blue)**</Span>：#AARRGGBBの色
+>> <Span Title = "Color.ARGB(Alpha, Red, Green, Blue)">**ARGB(Alpha, Red, Green, Blue)**</Span>：_#AARRGGBB_の色
 
 ### <Span Title = "全3種類">Sizeクラス</Span>
 > #### 1. 概要
