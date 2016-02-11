@@ -1,4 +1,4 @@
-## **GUI Helper Reference Guide === セット関数(GUIHelper.Set.*)**
+## GUI Helper Reference Guide === セット関数(GUIHelper.Set.*)
 ### 関数リスト
 |関数名                                |引数                                                                            |
 |:----------:                         |:----------:                                                                    |
