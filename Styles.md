@@ -45,6 +45,23 @@
 >> <br>
 >> <Span Title = "Color.ARGB(Alpha, Red, Green, Blue)">**ARGB(Alpha, Red, Green, Blue)**</Span>：_#AARRGGBB_の色
 
+### <Span Title = "全6種類">ScaleTypeクラス</Span>
+> #### 1. 概要
+>> 画像の縦横比を設定する定数
+>
+> #### 2. 定数一覧
+>> <Span Title = "ScaleType.Normal">**Normal**</Span>：通常モード
+>> <br>
+>> <Span Title = "ScaleType.AllFit">**AllFit**</Span>：最大サイズ
+>> <br>
+>> <Span Title = "ScaleType.Fit_Center_HorizontalWide">**Fit_Center_HorizontalWide**</Span>：中央中心・Xサイズ最大
+>> <br>
+>> <Span Title = "ScaleType.Fit_Center_VerticalWide">**Fit_Center_VerticalWide**</Span>：中央中心・Yサイズ最大
+>> <br>
+>> <Span Title = "ScaleType.Fit_Left_VerticalWide>**Fit_Left_VerticalWide**</Span>：左中心・Yサイズ最大
+>> <br>
+>> <Span Title = "ScaleType.Fit_Right_VerticalWide>**Fit_Right_VerticalWide**</Span>：右中心・Yサイズ最大
+
 ### <Span Title = "全3種類">Sizeクラス</Span>
 > #### 1. 概要
 >> 文字などの大きさを制御する定数
