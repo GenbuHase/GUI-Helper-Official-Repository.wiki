@@ -58,9 +58,9 @@
 >> <br>
 >> <Span Title = "ScaleType.Fit_Center_VerticalWide">**Fit_Center_VerticalWide**</Span>：中央中心・Yサイズ最大
 >> <br>
->> <Span Title = "ScaleType.Fit_Left_VerticalWide>**Fit_Left_VerticalWide**</Span>：左中心・Yサイズ最大
+>> <Span Title = "ScaleType.Fit_Left_VerticalWide">**Fit_Left_VerticalWide**</Span>：左中心・Yサイズ最大
 >> <br>
->> <Span Title = "ScaleType.Fit_Right_VerticalWide>**Fit_Right_VerticalWide**</Span>：右中心・Yサイズ最大
+>> <Span Title = "ScaleType.Fit_Right_VerticalWide">**Fit_Right_VerticalWide**</Span>：右中心・Yサイズ最大
 
 ### <Span Title = "全3種類">Sizeクラス</Span>
 > #### 1. 概要
