@@ -1,4 +1,4 @@
-# **～GUI Helper Wiki～**
+# ～GUI Helper Wiki～
 GUI Helper Wiki へようこそ！
 <br>
 このサイトは**GUI Helper**についてまとめています。
