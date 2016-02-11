@@ -1,4 +1,4 @@
-## **GUI Helper Reference Guide === プロパティ関数**
+## GUI Helper Reference Guide === プロパティ関数(GUIHelper.Property.*)
 このページは編集中です。間違いを含んでいる可能性があります。
 ### 概要
  SetOnPupUpWindow関数やSetOnDialog関数はView型オブジェクトを引数に取る。<br>
