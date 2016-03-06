@@ -30,15 +30,21 @@ Content：Function型
 >> 
 ```JavaScript
 function newLevel() {
-	CreateGUI(function() {
-		SetOnPopUpWindow(0,
-			AddButton(0, "For Example", Size.Wrap, Color.White, function() {
-				clientMessage("例コード");
-			}, function() {
-				⏎
-			})
-		, Size.Wrap, Size.Wrap, Align.Right, Align.Center, 0, 0);
-	});
+	with (GUIHelper) {
+		with (GUIHelper.Set) {
+			with (GUIHelper.Property) {
+				CreateGUI(function() {
+					SetOnPopUpWindow(0,
+						AddButton(0, "For Example", Size.Wrap, Color.White, function() {
+							clientMessage("例コード");
+						}, function() {
+							⏎
+						})
+					, Size.Wrap, Size.Wrap, Align.Right, Align.Center, 0, 0);
+				});
+			}
+		}
+	}
 }
 ```
 
@@ -59,15 +65,21 @@ ID：int型
 >> 
 ```JavaScript
 function newLevel() {
-	CreateGUI(function() {
-		SetOnPopUpWindow(0,
-			AddButton(0, "For Example", Size.Wrap, Color.White, function() {
-				clientMessage("例コード");
-			}, function() {
-				⏎
-			})
-		, Size.Wrap, Size.Wrap, Align.Right, Align.Center, 0, 0);
-	});
+	with (GUIHelper) {
+		with (GUIHelper.Set) {
+			with (GUIHelper.Property) {
+				CreateGUI(function() {
+					SetOnPopUpWindow(0,
+						AddButton(0, "For Example", Size.Wrap, Color.White, function() {
+							clientMessage("例コード");
+						}, function() {
+							⏎
+						})
+					, Size.Wrap, Size.Wrap, Align.Right, Align.Center, 0, 0);
+				});
+			}
+		}
+	}
 }
 ⏎
 function leaveGame() {
@@ -88,27 +100,39 @@ function leaveGame() {
 >> 
 ```JavaScript
 function newLevel() {
-	CreateGUI(function() {
-		SetOnPopUpWindow(0,
-			AddButton(0, "ボタン増殖", 10, Color.White, function() {
-				i++;
-				⏎
-				SetOnPopUpWindow(i,
-					AddButton(i, i.toString(), 10, Color.Blue, function() {
-						⏎
-					}, function() {
-						⏎
-					})
-				, Size.Wrap, 100, Align.Right, Align.Top, 0, 100 * i);
-			}, function() {
-				⏎
-			})
-		, Size.Wrap, 100, Align.Right, Align.Top, 0, 0);
-	});⏎
+	with (GUIHelper) {
+		with (GUIHelper.Set) {
+			with (GUIHelper.Property) {
+				CreateGUI(function() {
+					SetOnPopUpWindow(0,
+						AddButton(0, "ボタン増殖", 10, Color.White, function() {
+							i++;
+							⏎
+							SetOnPopUpWindow(i,
+								AddButton(i, i.toString(), 10, Color.Blue, function() {
+									⏎
+								}, function() {
+									⏎
+								})
+							, Size.Wrap, 100, Align.Right, Align.Top, 0, 100 * i);
+						}, function() {
+							⏎
+						})
+					, Size.Wrap, 100, Align.Right, Align.Top, 0, 0);
+				});⏎
+			}
+		}
+	}
 }
 ⏎
 function leaveGame() {
-	DeleteAllGUI();
+	with (GUIHelper) {
+		with (GUIHelper.Set) {
+			with (GUIHelper.Property) {
+				DeleteAllGUI();
+			}
+		}
+	}
 }
 ```
 
@@ -145,5 +169,20 @@ YPosition：int型
 >> 
 ```JavaScript
 function newLevel() {
+	with (GUIHelper) {
+		with (GUIHelper.Set) {
+			with (GUIHelper.Property) {
+				CreateGUI(function () {
+					SetOnPopUpWindow(0, 
+						AddButton(0, "(´・ω・`)", 10, Color.Magenta, function () {
+							clientMessage("(´・ω・`)");
+						}, function () {
+							⏎
+						})
+					, Size.Wrap, Size.Wrap, Align.Right, Align.Center, 0, 0);
+				});
+			}
+		}
+	}
 }
 ```
