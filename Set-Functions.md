@@ -3,15 +3,15 @@
 |関数名                                |引数                                                                            |
 |:----------:                         |:----------:                                                                    |
 |[CreateGUI](#creategui)              |-------------------------                                                       |
-|[DeleteGUI](#deletegui)              |**_int_** ID                                                                    |
+|[DeleteGUI](#deletegui)              |***int*** ID                                                                    |
 |[DeleteAllGUI](#deleteallgui)        |-------------------------                                                       |
-|[SetOnPopUpWindow](#setonpopupwindow)|**_int_** ID, **_Widget_** Content, **_int_** XSize, **_int_** YSize,           |
-|                                     |**_Align_** XAlign, **_Align_** YAlign, **_int_** XPosition, **_int_** YPosition|
-|[ShowDialog](#showdialog)            |**_int_** ID, **_String_** Title, **_Widget_** Content                          |
-|[ShowAlertDialog](#showalertdialog)  |**_int_** ID, **_String_** Title, **_String_** Message,                         |
-|                                     |**_String_** YesText, **_String_** CancelText, **_String_** NoText,             |
-|                                     |**_function_** YesFuc, **_function_** CancelFuc, **_function_** NoFuc,          |
-|                                     |**_Boolean_** IsCancelable                                                      |
+|[SetOnPopUpWindow](#setonpopupwindow)|***int*** ID, ***Widget*** Content, ***int*** XSize, ***int*** YSize,           |
+|                                     |***Align*** XAlign, ***Align*** YAlign, ***int*** XPosition, ***int*** YPosition|
+|[ShowDialog](#showdialog)            |***int*** ID, ***String*** Title, ***Widget*** Content                          |
+|[ShowAlertDialog](#showalertdialog)  |***int*** ID, ***String*** Title, ***String*** Message,                         |
+|                                     |***String*** YesText, ***String*** CancelText, ***String*** NoText,             |
+|                                     |***function*** YesFuc, ***function*** CancelFuc, ***function*** NoFuc,          |
+|                                     |***Boolean*** IsCancelable                                                      |
 
 ### CreateGUI
 > #### 1. 概要
