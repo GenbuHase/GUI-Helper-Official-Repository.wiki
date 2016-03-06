@@ -204,3 +204,26 @@ Content：Widget型
 > 
 > #### 3. For Example
 >> 
+```JavaScript
+function newLevel() {
+	with (GUIHelper) {
+		with (GUIHelper.Set) {
+			with (GUIHelper.Property) {
+				CreateGUI(function () {
+					SetOnPopUpWindow(0, 
+						AddButton(0, "(´・ω・`)", 10, Color.Magenta, function () {
+							ShowDialog(0, "(´・ω・`)ｼｮﾎﾞﾎﾞﾎﾞｰﾝ", 
+								AddLinearLayout(0, "Vertical", [
+									AddEditText(1, "", Color.White, Color.Red)
+								])
+							);
+						}, function () {
+							⏎
+						})
+					, Size.Wrap, Size.Wrap, Align.Right, Align.Center, 0, 0);
+				});
+			}
+		}
+	}
+}
+```
