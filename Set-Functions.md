@@ -186,3 +186,21 @@ function newLevel() {
 	}
 }
 ```
+
+### ShowDialog
+> #### 1. 概要
+>> MineCraft PE内にダイアログを呼び出します。
+>> <br>
+>> これに付きましては、`DeleteGUI`関数を**呼び出す必要がありません。(エラーを吐きます)**
+> 
+> #### 2. 引数一覧
+>> **ShowDialog**(<Span Title = "int型">ID</Span>, <Span Title = "String型">Title</Span>, <Span Title = "Widget型">Content</Span>);
+>> 
+```
+ID：int型
+Title：String型
+Content：Widget型
+```
+> 
+> #### 3. For Example
+>> 
