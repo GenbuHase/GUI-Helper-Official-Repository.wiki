@@ -13,3 +13,4 @@ _このページは編集中です。間違いを含んでいる可能性があ�
 |[AddToggle](#addtoggle)              |***int*** ID, ***String*** Text1, ***String*** Text2,                            |
 |                                     |***int*** TextSize1, ***int*** TextSize2, ***Color*** Color1, ***Color*** Color2,|
 |                                     |***Function*** Fuc1, ***Function*** Fuc2, ***Function*** LongFuc                 |
+|[AddEditText](#addedittext)          |***int*** ID, ***String*** Text, ***Color*** Color, ***Color*** BackGroundColor  |
