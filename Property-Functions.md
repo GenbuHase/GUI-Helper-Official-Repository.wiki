@@ -17,3 +17,5 @@ _このページは編集中です。間違いを含んでいる可能性があ�
 |[AddCheckBox](#addcheckbox)          |***int*** ID, ***Boolean*** Value, ***Function*** ChangeFuc                      |
 |[AddSeekBar](#addseekbar)            |***int*** ID, ***int*** Value, ***int*** MaxValue, ***Function*** DragFuc,       |
 |                                     |***Function*** TouchFuc, ***Function*** ReleaseFuc                               |
+|[AddProgressBar](#addprogressbar)    |***int*** ID, ***int*** Value, ***int*** MaxValue, ***String*** Size,            |
+|                                     |***Color*** Color                                                                |
