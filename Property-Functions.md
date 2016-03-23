@@ -19,3 +19,8 @@ _このページは編集中です。間違いを含んでいる可能性があ�
 |                                     |***Function*** TouchFuc, ***Function*** ReleaseFuc                               |
 |[AddProgressBar](#addprogressbar)    |***int*** ID, ***int*** Value, ***int*** MaxValue, ***String*** Size,            |
 |                                     |***Color*** Color                                                                |
+|[AddImageButton](#addimagebutton)    |***int*** ID, ***String*** Mode, ***String*** URL, ***ScaleType*** ScaleType,    |
+|                                     |***Function*** Fuc, ***Function*** LongFuc                                       |
+|[AddImageView](#addimageview)        |***int*** ID, ***String*** Mode, ***String*** URL                                |
+|[AddLinearLayout](#addlinearlayout)  |***int*** ID, ***String*** Type, ***Array*** Content                             |
+|[AddScrollView](#addscrollview)      |***int*** ID, ***Widget*** Content                                               |
